@@ -6,7 +6,7 @@
 你可以在WebGL下直接使用本项目的接口创建JsEnv单例。
 ```
 #if UNITY_WEBGL
-                jsEnv = Puerts.WebGL.GetBrowserEnv();
+                jsEnv = Puerts.WebGL.MainEnv.Get();
 #else 
                 jsEnv = new JsEnv();
 #endif 
